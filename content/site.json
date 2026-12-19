@@ -1684,6 +1684,7 @@
             "Four-way remote navigation",
             [
               "Added four-way remote control navigation for the Home screen, App Store and RG Board.",
+              "App Store improvements, including more accurate app icons.",
               "Bug fixes and quality-of-life improvements."
             ],
             {
@@ -1712,6 +1713,7 @@
             "遥控器四向导航",
             [
               "主界面、应用商店和 RG Board 键盘现已支持使用遥控器上下左右导航。",
+              "改进应用商店，让应用图标与对应的应用更准确地匹配。",
               "修复问题，优化日常使用体验。"
             ],
             {
@@ -1740,6 +1742,7 @@
             "リモコンの上下左右キーに対応",
             [
               "ホーム画面、アプリストア、RG Board でリモコンの上下左右キーを使って移動できるようになりました。",
+              "アプリストアを改善し、各アプリに対応するアイコンがより正確に表示されるようになりました。",
               "不具合を修正し、使い勝手を改善しました。"
             ],
             {

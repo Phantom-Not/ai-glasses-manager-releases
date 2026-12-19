@@ -29,6 +29,7 @@ The [complete product guide](https://phantom-not.github.io/ai-glasses-manager-re
 
 - Introducing RG Board, a built-in keyboard with offline voice typing in English and Chinese, plus Chinese Pinyin support.
 - Added four-way remote control navigation for the Home screen, App Store and RG Board.
+- App Store improvements, including more accurate app icons.
 - Bug fixes and quality-of-life improvements.
 
 [Release notes](https://github.com/Phantom-Not/ai-glasses-manager-releases/releases/tag/v2.6.6)

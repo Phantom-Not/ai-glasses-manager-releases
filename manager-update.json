@@ -1,24 +1,24 @@
 {
   "packageName": "com.bruce.rokidmanager",
-  "versionCode": 22,
+  "versionCode": 23,
   "versionName": "2.6.6",
   "apkUrl": "https://annian.online/ota/AI-Glasses-Manager-2.6.6.apk",
   "mirrors": [
     "https://github.com/Phantom-Not/ai-glasses-manager-releases/releases/download/v2.6.6/AI-Glasses-Manager-2.6.6.apk",
     "https://mirror.ghproxy.com/https://github.com/Phantom-Not/ai-glasses-manager-releases/releases/download/v2.6.6/AI-Glasses-Manager-2.6.6.apk"
   ],
-  "sha256": "b98dc8a7281aebaf1547bebf72ad5c2580423333c928031e0643f91b0a8425ac",
+  "sha256": "47b2960267d0f090831cb827c7188c4a0244e309a486380b2306876c10a20577",
   "releaseNotes": {
-    "en": "Introducing RG Board, a built-in keyboard with offline voice typing in English and Chinese, plus Chinese Pinyin support.\nAdded four-way remote control navigation for the Home screen, App Store and RG Board.\nBug fixes and quality-of-life improvements.",
-    "zh": "新增内置键盘 RG Board，支持中英文离线语音输入和中文拼音输入。\n主界面、应用商店和 RG Board 键盘现已支持使用遥控器上下左右导航。\n修复问题，优化日常使用体验。",
-    "zh-Hant": "新增內建鍵盤 RG Board，支援中英文離線語音輸入及中文拼音輸入。\n現在可以使用遙控器的上下左右鍵，在主畫面、應用程式商店和 RG Board 鍵盤上移動。\n修正問題，改善日常使用體驗。",
-    "yue": "新增內置鍵盤 RG Board，支援中英文離線語音輸入同中文拼音輸入。\n而家可以用遙控器嘅上下左右鍵，喺主畫面、應用程式商店同 RG Board 鍵盤上面移動。\n修正問題，令日常操作更順暢。",
-    "ko": "내장 키보드 RG Board가 추가되었습니다. 영어와 중국어 오프라인 음성 입력 및 중국어 병음 입력을 지원합니다.\n홈 화면, 앱 스토어, RG Board에서 리모컨의 상하좌우 방향키로 이동할 수 있습니다.\n버그를 수정하고 사용 편의성을 개선했습니다.",
-    "ru": "Появилась встроенная клавиатура RG Board с голосовым вводом на английском и китайском без интернета и вводом китайских иероглифов с помощью пиньиня.\nНа главном экране, в магазине приложений и на клавиатуре RG Board теперь можно перемещаться во всех четырёх направлениях с помощью пульта.\nИсправили ошибки и сделали приложение удобнее.",
-    "ja": "内蔵キーボード「RG Board」を追加しました。英語と中国語のオフライン音声入力に加え、中国語のピンイン入力にも対応しています。\nホーム画面、アプリストア、RG Board でリモコンの上下左右キーを使って移動できるようになりました。\n不具合を修正し、使い勝手を改善しました。",
-    "fr": "Le nouveau clavier intégré RG Board prend en charge la dictée hors ligne en anglais et en chinois, ainsi que la saisie du chinois en pinyin.\nLes quatre touches directionnelles de la télécommande permettent désormais de naviguer sur l’écran d’accueil, dans la boutique d’applications et sur le clavier RG Board.\nCorrection de bugs et amélioration du confort d’utilisation.",
-    "de": "Die neue integrierte Tastatur RG Board unterstützt die Offline-Spracheingabe auf Englisch und Chinesisch sowie die chinesische Pinyin-Eingabe.\nAuf dem Startbildschirm, im App Store und auf der Tastatur RG Board können Sie jetzt mit allen vier Pfeiltasten der Fernbedienung navigieren.\nFehler behoben und Bedienung verbessert.",
-    "es": "El nuevo teclado integrado RG Board permite dictar sin conexión en inglés y chino, y escribir en chino con pinyin.\nAhora puedes usar las cuatro flechas del mando a distancia para moverte por la pantalla de inicio, la tienda de aplicaciones y el teclado RG Board.\nSe han corregido errores y se ha mejorado la experiencia de uso.",
-    "ar": "أضفنا لوحة المفاتيح المدمجة RG Board التي تدعم الإملاء الصوتي بالإنجليزية والصينية دون اتصال بالإنترنت، والكتابة بالصينية باستخدام نظام بينيين.\nيمكنك الآن استخدام أزرار الاتجاهات الأربعة في جهاز التحكم عن بُعد للتنقل في الشاشة الرئيسية ومتجر التطبيقات ولوحة مفاتيح RG Board.\nأصلحنا بعض الأخطاء وحسّنا سهولة الاستخدام."
+    "en": "Introducing RG Board, a built-in keyboard with offline voice typing in English and Chinese, plus Chinese Pinyin support.\nAdded four-way remote control navigation for the Home screen, App Store and RG Board.\nApp Store improvements, including more accurate app icons.\nBug fixes and quality-of-life improvements.",
+    "zh": "新增内置键盘 RG Board，支持中英文离线语音输入和中文拼音输入。\n主界面、应用商店和 RG Board 键盘现已支持使用遥控器上下左右导航。\n改进应用商店，让应用图标与对应的应用更准确地匹配。\n修复问题，优化日常使用体验。",
+    "zh-Hant": "新增內建鍵盤 RG Board，支援中英文離線語音輸入及中文拼音輸入。\n現在可以使用遙控器的上下左右鍵，在主畫面、應用程式商店和 RG Board 鍵盤上移動。\n改善應用程式商店，讓圖示更準確地對應各個應用程式。\n修正問題，改善日常使用體驗。",
+    "yue": "新增內置鍵盤 RG Board，支援中英文離線語音輸入同中文拼音輸入。\n而家可以用遙控器嘅上下左右鍵，喺主畫面、應用程式商店同 RG Board 鍵盤上面移動。\n改善咗應用程式商店，令圖示同應用程式配對得更準確。\n修正問題，令日常操作更順暢。",
+    "ko": "내장 키보드 RG Board가 추가되었습니다. 영어와 중국어 오프라인 음성 입력 및 중국어 병음 입력을 지원합니다.\n홈 화면, 앱 스토어, RG Board에서 리모컨의 상하좌우 방향키로 이동할 수 있습니다.\n앱 스토어를 개선해 각 앱에 맞는 아이콘이 더 정확하게 표시됩니다.\n버그를 수정하고 사용 편의성을 개선했습니다.",
+    "ru": "Появилась встроенная клавиатура RG Board с голосовым вводом на английском и китайском без интернета и вводом китайских иероглифов с помощью пиньиня.\nНа главном экране, в магазине приложений и на клавиатуре RG Board теперь можно перемещаться во всех четырёх направлениях с помощью пульта.\nУлучшили магазин приложений. Теперь значки точнее соответствуют приложениям.\nИсправили ошибки и сделали приложение удобнее.",
+    "ja": "内蔵キーボード「RG Board」を追加しました。英語と中国語のオフライン音声入力に加え、中国語のピンイン入力にも対応しています。\nホーム画面、アプリストア、RG Board でリモコンの上下左右キーを使って移動できるようになりました。\nアプリストアを改善し、各アプリに対応するアイコンがより正確に表示されるようになりました。\n不具合を修正し、使い勝手を改善しました。",
+    "fr": "Le nouveau clavier intégré RG Board prend en charge la dictée hors ligne en anglais et en chinois, ainsi que la saisie du chinois en pinyin.\nLes quatre touches directionnelles de la télécommande permettent désormais de naviguer sur l’écran d’accueil, dans la boutique d’applications et sur le clavier RG Board.\nLa boutique d’applications a été améliorée. Les icônes correspondent mieux aux applications affichées.\nCorrection de bugs et amélioration du confort d’utilisation.",
+    "de": "Die neue integrierte Tastatur RG Board unterstützt die Offline-Spracheingabe auf Englisch und Chinesisch sowie die chinesische Pinyin-Eingabe.\nAuf dem Startbildschirm, im App Store und auf der Tastatur RG Board können Sie jetzt mit allen vier Pfeiltasten der Fernbedienung navigieren.\nDer App Store wurde verbessert und zeigt jetzt zuverlässiger das passende App-Symbol an.\nFehler behoben und Bedienung verbessert.",
+    "es": "El nuevo teclado integrado RG Board permite dictar sin conexión en inglés y chino, y escribir en chino con pinyin.\nAhora puedes usar las cuatro flechas del mando a distancia para moverte por la pantalla de inicio, la tienda de aplicaciones y el teclado RG Board.\nMejoramos la tienda de aplicaciones para que los iconos se correspondan mejor con cada aplicación.\nSe han corregido errores y se ha mejorado la experiencia de uso.",
+    "ar": "أضفنا لوحة المفاتيح المدمجة RG Board التي تدعم الإملاء الصوتي بالإنجليزية والصينية دون اتصال بالإنترنت، والكتابة بالصينية باستخدام نظام بينيين.\nيمكنك الآن استخدام أزرار الاتجاهات الأربعة في جهاز التحكم عن بُعد للتنقل في الشاشة الرئيسية ومتجر التطبيقات ولوحة مفاتيح RG Board.\nحسّنا متجر التطبيقات لتظهر الأيقونة الصحيحة لكل تطبيق بدقة أكبر.\nأصلحنا بعض الأخطاء وحسّنا سهولة الاستخدام."
   }
 }
