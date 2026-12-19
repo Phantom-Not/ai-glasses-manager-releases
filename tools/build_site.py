@@ -76,6 +76,23 @@ def layout(slug,lang,page,body,kind='page',release=None):
     year=DATA['updated'][:4]
     overlay=photo_viewer(lang) if slug in ('home','camera-filters') else ''
     return '<!doctype html>\n<html lang="'+loc['lang']+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>'+e(page['title'])+'</title><meta name="description" content="'+e(page['description'])+'"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="'+pageurl+'">'+alternates+'<link rel="alternate" type="application/atom+xml" title="'+e('AI Glasses Manager '+ui['feed_title'])+'" href="'+feed_url+'"><meta property="og:type" content="'+('article' if release else 'website')+'"><meta property="og:site_name" content="AI Glasses Manager"><meta property="og:title" content="'+e(page['title'])+'"><meta property="og:description" content="'+e(page['description'])+'"><meta property="og:url" content="'+pageurl+'"><meta property="og:image" content="'+BASE+'/images/home.png"><meta property="og:image:alt" content="'+e(ui['social_alt'])+'"><meta property="og:locale" content="'+loc['og_locale']+'"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="'+e(page['title'])+'"><meta name="twitter:description" content="'+e(page['description'])+'"><meta name="twitter:image" content="'+BASE+'/images/home.png"><meta name="theme-color" content="#f7f8f5" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0c1820" media="(prefers-color-scheme: dark)"><script src="'+PREFIX+'/assets/theme.js"></script><link rel="icon" href="'+PREFIX+'/assets/manager-icon.png" type="image/png"><link rel="apple-touch-icon" href="'+PREFIX+'/assets/manager-icon.png"><link rel="stylesheet" href="'+PREFIX+'/assets/site.css"><script type="application/ld+json">'+jsonld+'</script></head><body><a class="skip-link" href="#main">'+e(loc['skip'])+'</a><header class="site-header"><div class="nav-wrap"><a class="brand" href="'+path('home',lang)+'"><img src="'+PREFIX+'/assets/manager-icon.png" width="48" height="48" alt=""><span>AI Glasses<span class="brand-second">Manager</span></span></a><nav class="desktop-nav" aria-label="'+e(ui['main_navigation'])+'">'+nav+'</nav><div class="header-tools">'+langmenu+theme_menu(lang)+'</div><details class="mobile-menu"><summary aria-label="'+e(ui['open_navigation'])+'"><span aria-hidden="true">☰</span></summary><nav aria-label="'+e(ui['mobile_navigation'])+'">'+nav+'</nav></details></div></header><main id="main" class="'+kind+'">'+body+'</main><footer class="site-footer"><div class="footer-main"><div><strong>AI Glasses Manager</strong><p>'+e(loc['footer'])+'</p></div><div class="footer-links"><a href="'+REPO+'/issues">'+e(loc['support'])+'</a><a href="'+REPO+'">'+e(loc['source'])+'</a><a href="'+path('updates',lang)+'">'+e(loc['nav']['updates'])+'</a><a href="'+path('updates#feed',lang)+'" title="Atom">'+e(loc['feed'])+'</a>'+langlinks+'</div></div><p class="privacy-note">'+e(loc['privacy'])+'</p><p class="copyright">© '+year+' Bruce · AI Glasses Manager</p></footer>'+overlay+'</body></html>\n'
+def install_gallery(lang):
+    page = DATA['pages']['app-store'][lang]['showcase']
+    figures = []
+    for app in page['apps']:
+        name, label, alt, filename = app
+        figures.append(
+            '<figure><a href="'+asset(filename)+'"><img src="'+asset(filename)+'" alt="'+e(alt)+'" width="480" height="640" loading="lazy" decoding="async"></a>'
+            '<figcaption><strong>'+e(name)+'</strong><span>'+e(label)+'</span></figcaption></figure>'
+        )
+    return (
+        '<section class="app-examples" id="install-examples" aria-labelledby="examples-title">'
+        '<header><div><span class="eyebrow">'+e(page['kicker'])+'</span>'
+        '<h2 id="examples-title">'+e(page['heading'])+'</h2></div><p>'+e(page['intro'])+'</p></header>'
+        '<div class="app-screens">'+''.join(figures)+'</div>'
+        '<p class="availability">'+e(page['notice'])+'</p></section>'
+    )
+
 def home(lang,page):
     loc=DATA['locales'][lang];ui=loc['ui']
     firstimage='<div class="screenshot-stack"><figure class="shot back"><img src="'+asset('home.png')+'" alt="'+e(ui['home_alt'])+'" width="480" height="640" decoding="async"></figure><figure class="shot front"><img src="'+asset('app-store.png')+'" alt="'+e(ui['store_alt'])+'" width="480" height="640" decoding="async"></figure><span class="screen-label">'+e(ui['actual_screens'])+'</span></div>'
@@ -86,7 +103,7 @@ def home(lang,page):
     camera='<section class="home-camera"><div class="section-top"><span class="eyebrow">'+e(loc['nav']['camera-filters'])+'</span><h2>'+e(page['camera_head'])+'</h2><p>'+e(page['camera_body'])+'</p><a class="text-link" href="'+path('camera-filters#how-to',lang)+'">'+e(page['camera_link'])+' ↗</a></div>'+filter_cards(DATA['pages']['camera-filters'][lang])+'</section>'
     daily='<section class="home-feature daily"><div><span class="eyebrow">'+e(loc['nav']['features'])+'</span><h2>'+e(page['daily_head'])+'</h2><p>'+e(page['daily_body'])+'</p><a class="text-link" href="'+path('features',lang)+'">'+e(page['secondary'])+' ↗</a></div><div class="tool-links">'+''.join('<a href="'+path(target,lang)+'"><span>'+e(label)+'</span><span aria-hidden="true">↗</span></a>' for target,label in [('files',loc['nav']['files']),('features#sound',ui['sound_tools']),('features#shortcuts',ui['shortcuts']),('help',loc['nav']['help'])])+'</div></section>'
     updates='<section class="home-updates"><span class="eyebrow">'+e(loc['nav']['updates'])+'</span><h2>'+e(page['updates_head'])+'</h2><p>'+e(page['updates_body'])+'</p>'+release_cards(lang,2)+'<a class="text-link" href="'+path('updates',lang)+'">'+e(loc['all_updates'])+' ↗</a></section>'
-    return hero+metrics+introduction+store+camera+daily+updates
+    return hero+metrics+store+install_gallery(lang)+introduction+camera+daily+updates
 def standard(lang,page,slug):
     loc=DATA['locales'][lang]
     head='<header class="page-heading"><span class="eyebrow">'+e(page['eyebrow'])+'</span><h1>'+e(page['h1'])+'</h1><p>'+e(page['lede'])+'</p></header>'
@@ -100,6 +117,8 @@ def standard(lang,page,slug):
     if page.get('filters'):body+=filter_cards(page)
     for i,section in enumerate(sections):
         body+=section_html(section,i+1)
+        if slug=='app-store' and section['id']=='downloads':
+            body+=install_gallery(lang)
         if slug=='help' and section['id']=='install':
             body+='<pre class="install-command"><code>adb install -r AI-Glasses-Manager-'+e(VERSION)+'.apk</code></pre>'
     if page.get('faq'):

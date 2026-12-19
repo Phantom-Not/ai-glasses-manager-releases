@@ -106,6 +106,10 @@ def check():
             if target is None:continue
             assert target.is_file(),('Broken link',file,link,target)
             if fragment:assert target in pages and fragment in pages[target].ids,('Broken fragment',file,link)
+        if page.canonical[0] in (BASE+'/'+locale, BASE+'/'+locale+'app-store/'):
+            assert 'install-examples' in page.ids, ('Missing installation examples',file)
+            for name in ('instagram-update.png','telegram-install.png','whatsapp-update.png'):
+                assert PREFIX+'/images/'+name in page.links, ('Missing installation screenshot',file,name)
         for img in page.images:
             assert 'alt' in img and 'width' in img and 'height' in img,('Image dimensions/alt',file,img)
             target,_=local_target(img.get('src',''),file);assert target and target.is_file(),('Missing image',file,img)

@@ -5,7 +5,7 @@
   <p>
     <a href="https://phantom-not.github.io/ai-glasses-manager-releases/">Explore the product guide</a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/Phantom-Not/ai-glasses-manager-releases/releases/latest">Download 2.6.5</a>
+    <a href="https://github.com/Phantom-Not/ai-glasses-manager-releases/releases/latest">Download 2.6.6</a>
     &nbsp;•&nbsp;
     <a href="https://phantom-not.github.io/ai-glasses-manager-releases/zh/">简体中文</a>
     &nbsp;•&nbsp;
@@ -25,15 +25,17 @@ The [complete product guide](https://phantom-not.github.io/ai-glasses-manager-re
   <img src="docs/images/manager-settings.png" alt="AI Glasses Manager settings" width="30%">
 </p>
 
-## What’s new in 2.6.5
+## What’s new in 2.6.6
 
-Bug fixes and quality-of-life improvements.
+- Introducing RG Board, a built-in keyboard with offline voice typing in English and Chinese, plus Chinese Pinyin support.
+- Added four-way remote control navigation for the Home screen, App Store and RG Board.
+- Bug fixes and quality-of-life improvements.
 
-[Release notes](https://github.com/Phantom-Not/ai-glasses-manager-releases/releases/tag/v2.6.5)
+[Release notes](https://github.com/Phantom-Not/ai-glasses-manager-releases/releases/tag/v2.6.6)
 
-## A full Android App Store alongside Rokid developer apps
+## Download Android apps directly on Rokid Glasses
 
-Manager’s built-in App Store brings together **thousands of Android app listings**, with curated, developer, global and China-friendly selections. The dedicated Rokid developer collection is one part of that wider catalogue.
+Search **thousands of Android app listings** and install compatible apps directly on your glasses. Open a listing, check the available build and choose **Install**. Android asks you to confirm before installation. You can also explore apps built specifically for Rokid Glasses.
 
 - Search for apps and browse categories.
 - Read app details and check available download options.
@@ -100,7 +102,7 @@ Activation is normally restored after reinstalling on the same device. A factory
 Download from the [official release page](https://github.com/Phantom-Not/ai-glasses-manager-releases/releases/latest) or an official mirror listed in [manager-update.json](manager-update.json). Use the Android package installer or a connected computer for the initial installation:
 
 ```text
-adb install -r AI-Glasses-Manager-2.6.5.apk
+adb install -r AI-Glasses-Manager-2.6.6.apk
 ```
 
 Then open Manager from the Rokid launcher. The [installation guide and FAQ](https://phantom-not.github.io/ai-glasses-manager-releases/help/) cover device activation, updates and common questions.

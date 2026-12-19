@@ -47,3 +47,19 @@ html.photo-viewer-open{overflow:hidden;scrollbar-gutter:stable}.photo-viewer{--v
 .filter-3 .filter-photo a{border-radius:16px 65px 16px 65px;transform:rotate(2deg)}
 .filter-4 .filter-photo a{border-radius:100px 100px 24px 24px;transform:rotate(-3deg)}
 .filter-5 .filter-photo a{border-radius:75px 25px 75px 25px;transform:rotate(-2deg)}
+
+/* App installation examples */
+.app-examples{margin:12px 0 44px;padding:clamp(22px,4vw,50px);background:var(--panel);border:1px solid var(--line);border-radius:28px;scroll-margin-top:96px}
+.app-examples header{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;margin-bottom:30px}
+.app-examples h2{font-size:clamp(28px,3vw,42px);letter-spacing:-.035em;line-height:1.1;margin:8px 0 0}
+.app-examples header p{max-width:335px;margin:0;color:var(--muted);line-height:1.55}
+.app-screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,232px),1fr));gap:clamp(18px,3vw,32px);align-items:start;justify-content:center}
+.app-screens figure{margin:0 auto;width:100%;max-width:342px}
+.app-screens a{display:block;overflow:hidden;border-radius:19px;background:#000;border:5px solid #1a303b;box-shadow:0 15px 24px -18px #0d253bcc;transition:border-color .16s ease}
+.app-screens a:hover,.app-screens a:focus-visible{border-color:var(--focus)}
+.app-screens img{display:block;width:100%;height:auto}
+.app-screens figcaption{padding-top:18px;display:grid;gap:3px}
+.app-screens strong{font-size:20px;letter-spacing:-.02em}
+.app-screens span,.app-examples .availability{color:var(--muted);font-size:14px;line-height:1.55}
+.app-examples .availability{border-top:1px solid var(--line);margin:26px 0 0;padding-top:18px}
+@media(max-width:760px){.app-examples header{display:grid;gap:14px}.app-examples header p{max-width:none}.app-screens{gap:28px}}

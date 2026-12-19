@@ -1,8 +1,8 @@
 {
   "base_url": "https://phantom-not.github.io/ai-glasses-manager-releases",
   "repository": "https://github.com/Phantom-Not/ai-glasses-manager-releases",
-  "current_version": "2.6.5",
-  "updated": "2026-11-23",
+  "current_version": "2.6.6",
+  "updated": "2026-12-19",
   "author": "Bruce",
   "locales": {
     "en": {
@@ -17,7 +17,7 @@
         "updates": "Updates",
         "help": "Install & help"
       },
-      "download": "Download 2.6.5",
+      "download": "Download 2.6.6",
       "release_label": "Current release",
       "skip": "Skip to content",
       "on_this_page": "On this page",
@@ -81,7 +81,7 @@
         "updates": "版本更新",
         "help": "安装与帮助"
       },
-      "download": "下载 2.6.5",
+      "download": "下载 2.6.6",
       "release_label": "当前版本",
       "skip": "跳转到正文",
       "on_this_page": "本页内容",
@@ -147,7 +147,7 @@
         "updates": "更新情報",
         "help": "導入とサポート"
       },
-      "download": "2.6.5 をダウンロード",
+      "download": "2.6.6 をダウンロード",
       "release_label": "公開中のバージョン",
       "skip": "本文へ移動",
       "on_this_page": "このページの内容",
@@ -205,17 +205,17 @@
         "description": "AI Glasses Manager, formerly Rokid Manager, brings an Android App Store, Matrix camera filters, Gallery, files and device controls directly to Rokid Glasses.",
         "eyebrow": "AI Glasses Manager · Formerly Rokid Manager",
         "h1": "More from your Rokid Glasses.",
-        "lede": "Apps, camera filters, photos, files and settings. All together, right on your glasses.",
+        "lede": "Find and install compatible Android apps directly on your Rokid Glasses. Use RG Board to type, capture photos with filters and manage your files in one place.",
         "intro": "Hi, I’m Bruce. I built Manager so I could do more on my glasses without reaching for my phone each time. This is the official guide to what the app can do and what changes with each release.",
         "secondary": "See all features",
-        "store_head": "Android apps and Rokid projects, together.",
-        "store_body": "The built-in App Store has a broad Android catalogue as well as a curated collection of apps made for Rokid Glasses. Browse thousands of listings, search by name, manage downloads and check for supported app updates.",
+        "store_head": "Apps you know, right on your glasses.",
+        "store_body": "Search thousands of Android listings, check the available build and install compatible apps without moving APKs from a computer. You can also explore projects built specifically for Rokid Glasses.",
         "camera_head": "See the everyday differently.",
         "camera_body": "See how the six filters change the look of a familiar scene, from Matrix code and Cyber Glitch to VHS tape and glowing light trails.",
         "daily_head": "The everyday things matter, too.",
         "daily_body": "Move files over Wi-Fi, open local folders, adjust sound, reach device settings and add shortcuts to your most-used Manager tools.",
         "updates_head": "What changed in each update?",
-        "updates_body": "Browse the features and fixes from 2.5.9 onward, starting with 2.6.5.",
+        "updates_body": "Browse the features and fixes from 2.5.9 onward, starting with 2.6.6.",
         "metrics": [
           [
             "6",
@@ -235,24 +235,24 @@
         "h1_lines": [
           "More from your Rokid Glasses."
         ],
-        "updated": "2026-11-23"
+        "updated": "2026-12-19"
       },
       "zh": {
         "title": "AI Glasses Manager 管理器 | Rokid 眼镜应用商店、相机滤镜与工具",
         "description": "AI Glasses Manager 原名 Rokid Manager，由 Bruce 独立开发。直接在 Rokid 眼镜上使用 Android 应用商店、矩阵 滤镜、图库、文件传输和设备控制。",
         "eyebrow": "AI Glasses Manager · 原名 Rokid Manager",
         "h1": "让 Rokid 眼镜做更多事。",
-        "lede": "应用、相机滤镜、照片、文件和设置，都在眼镜上完成。",
+        "lede": "直接在 Rokid 眼镜上查找并安装兼容的 Android 应用。用 RG Board 输入文字，使用滤镜拍照，随时管理文件。",
         "intro": "我是 Bruce。我开发管理器，是因为希望在眼镜上直接完成更多操作，不必总是拿出手机。这里介绍应用的实际功能，也会说明每个版本带来了什么变化。",
         "secondary": "查看全部功能",
-        "store_head": "Android 应用和 Rokid 社区项目，都能找到。",
-        "store_body": "内置商店既有广泛的 Android 应用目录，也有专为 Rokid 眼镜整理的开发者应用。你可以浏览数千条应用信息、按名称搜索、管理下载，并检查受支持应用的更新。",
+        "store_head": "熟悉的应用，直接装到眼镜上",
+        "store_body": "浏览数千条 Android 应用信息，查看可用版本，直接安装兼容的应用，无需从电脑传输 APK。你还可以探索专为 Rokid 眼镜开发的社区项目。",
         "camera_head": "熟悉的风景，也能拍出新感觉。",
         "camera_body": "看看六款滤镜如何改变熟悉的场景，从矩阵的绿色代码、赛博故障，到 VHS 的复古质感和发光轨迹。",
         "daily_head": "日常操作，也值得更顺手。",
         "daily_body": "通过 Wi-Fi 传文件、打开本地文件夹、调整音量、进入设备设置，还可以为常用工具添加管理器快捷方式。",
         "updates_head": "每次更新，具体变了什么？",
-        "updates_body": "查看 2.5.9 以来的新功能与修复，从 2.6.5 开始。",
+        "updates_body": "查看 2.5.9 以来的新功能与修复，从 2.6.6 开始。",
         "metrics": [
           [
             "6",
@@ -272,25 +272,25 @@
         "h1_lines": [
           "让 Rokid 眼镜做更多事。"
         ],
-        "updated": "2026-11-23"
+        "updated": "2026-12-19"
       },
       "ja": {
         "title": "AI Glasses Manager | Rokid Glasses のアプリストア・カメラ・便利機能",
         "description": "旧 Rokid Manager。Android アプリストア、マトリックス などのカメラフィルター、アルバム、ファイル転送、各種設定を Rokid Glasses 上で使えるアプリです。",
         "eyebrow": "AI Glasses Manager・旧 Rokid Manager",
         "h1": "Rokid Glasses で、できることをもっと。",
-        "lede": "アプリも、カメラも、写真も、ファイルも。よく使う機能を、眼鏡の中にひとまとめ。",
+        "lede": "Rokid Glasses で対応する Android アプリを検索して、そのままインストール。RG Board での文字入力やフィルター撮影、ファイル管理も眼鏡上で行えます。",
         "intro": "開発者の Bruce です。スマートフォンを取り出さなくても、眼鏡でもっといろいろなことができたら。そんな思いで Manager を作りました。このサイトでは、アプリの機能や各バージョンの更新内容をご紹介します。",
         "secondary": "すべての機能を見る",
-        "store_head": "Android アプリも、Rokid 向けアプリも。",
-        "store_body": "内蔵ストアには、幅広い Android アプリと、Rokid Glasses 向けに作られた開発者アプリが並んでいます。数千件の掲載アプリから検索し、ダウンロードの管理や対応アプリの更新確認ができます。",
+        "store_head": "いつものアプリを、眼鏡にも。",
+        "store_body": "数千件の Android アプリから目的のものを探し、対応するビルドを選んでインストールできます。パソコンから APK を転送する必要はありません。Rokid Glasses 向けのコミュニティ作品も探せます。",
         "camera_head": "いつもの景色を、少し違う一枚に。",
         "camera_body": "マトリックス のコードや サイバー・グリッチ から、VHS の質感や光の軌跡まで、6種類のフィルターの作例をご覧ください。",
         "camera_link": "フィルターと使い方を見る",
         "daily_head": "日々の使いやすさも、大切に。",
         "daily_body": "Wi-Fi でのファイル転送、フォルダーの閲覧、音量調整、端末設定へのアクセス。よく使う機能は、ランチャーにショートカットを追加できます。",
         "updates_head": "アップデートで、何が変わった？",
-        "updates_body": "2.6.5 をはじめ、2.5.9 以降の新機能や修正内容を確認できます。",
+        "updates_body": "2.6.6 をはじめ、2.5.9 以降の新機能や修正内容を確認できます。",
         "metrics": [
           [
             "6",
@@ -310,7 +310,7 @@
           "Rokid Glasses で、",
           "できることをもっと。"
         ],
-        "updated": "2026-11-23"
+        "updated": "2026-12-19"
       }
     },
     "app-store": {
@@ -318,15 +318,15 @@
         "title": "Android App Store for Rokid Glasses | AI Glasses Manager",
         "description": "Browse thousands of Android apps and curated Rokid developer projects on your glasses. Search, manage downloads, install supported APKs and check app updates.",
         "eyebrow": "The built-in App Store",
-        "h1": "A bigger app catalogue. On your glasses.",
-        "lede": "Explore Android apps alongside the projects people are building specifically for Rokid.",
+        "h1": "Download apps on Rokid Glasses",
+        "lede": "Find an app, check its details and choose Install. Manager handles the download, then Android asks you to confirm on the glasses.",
         "sections": [
           {
             "id": "catalogue",
-            "title": "A broad Android catalogue",
+            "title": "Search thousands of listings",
             "paragraphs": [
-              "Manager’s App Store brings together curated, developer, global and China-friendly selections. It is useful for finding ordinary Android apps as well as specialist glasses tools.",
-              "Search by name, browse categories and read an app’s details before deciding what to install. The catalogue contains thousands of listings; the exact selection changes with available sources."
+              "Browse thousands of Android listings, including media players, messaging apps and utilities. Many compatible apps can be downloaded and installed directly on the glasses.",
+              "Use the arrow keys on a remote to move through the grid. Select an app to review its description, build and download options. You can also type a name with RG Board."
             ],
             "bullets": [
               "Browse apps, utilities and media tools.",
@@ -341,21 +341,17 @@
             "title": "A separate home for Rokid developers",
             "paragraphs": [
               "The curated developer collection highlights community projects made for Rokid Glasses. It is one part of the App Store, alongside the wider Android catalogue.",
-              "A community listing does not mean Manager owns or develops that app. Each project remains the work of its own publisher.",
-              "Updated the catalog and improved keyboard and mouse navigation."
+              "A community listing does not mean Manager owns or develops that app. Each project remains the work of its own publisher."
             ]
           },
           {
             "id": "downloads",
-            "title": "Stay in control of downloads",
-            "paragraphs": [
-              "Manage downloads with pause, resume and cancel controls. Downloads can continue in the background while you leave the Store. When a supported APK is ready, you can open the installation flow on the glasses."
-            ],
-            "bullets": [
-              "Pause a download and resume it later.",
-              "Cancel a download you no longer need.",
-              "Install a supported APK when the download is ready.",
-              "See available updates for supported installed apps."
+            "title": "From download to install",
+            "paragraphs": [],
+            "steps": [
+              "Open the app’s details and check the available build.",
+              "Choose Install to start the download. You can pause or resume it while you browse.",
+              "Review Android’s confirmation on the glasses and choose Install to continue."
             ]
           },
           {
@@ -367,21 +363,47 @@
             ]
           }
         ],
-        "updated": "2026-11-09"
+        "updated": "2026-12-19",
+        "showcase": {
+          "kicker": "On Rokid Glasses",
+          "heading": "Install or update an app",
+          "intro": "Check the app name and icon before you confirm. Select a screenshot to see the full display.",
+          "notice": "These are Android prompts for publisher APKs opened in Manager’s Files tool. Store availability and app compatibility vary. Some features require a phone or Google services.",
+          "apps": [
+            [
+              "Instagram",
+              "Update an existing app",
+              "Android update confirmation for Instagram on Rokid Glasses",
+              "instagram-update.png"
+            ],
+            [
+              "Telegram",
+              "Confirm a new installation",
+              "Android installation confirmation for Telegram on Rokid Glasses",
+              "telegram-install.png"
+            ],
+            [
+              "WhatsApp",
+              "Update an existing app",
+              "Android update confirmation for WhatsApp on Rokid Glasses",
+              "whatsapp-update.png"
+            ]
+          ]
+        }
       },
       "zh": {
         "title": "Rokid 眼镜上的 Android 应用商店 | AI Glasses Manager",
         "description": "在眼镜上浏览数千条 Android 应用信息和 Rokid 开发者项目，搜索应用、管理下载、安装受支持的 APK，并检查应用更新。",
         "eyebrow": "内置应用商店",
-        "h1": "更丰富的应用目录，直接在眼镜上浏览。",
-        "lede": "既能找到 Android 应用，也能探索专为 Rokid 开发的社区项目。",
+        "h1": "在 Rokid 眼镜上下载应用",
+        "lede": "找到应用，查看详情并选择“安装”。管理器会下载文件，随后由 Android 在眼镜上提示你确认安装。",
         "sections": [
           {
             "id": "catalogue",
-            "title": "广泛的 Android 应用目录",
+            "title": "搜索数千条应用信息",
             "paragraphs": [
-              "管理器商店提供精选应用、开发者项目、全球及中国区友好应用等分类。除了眼镜专用工具，也可以寻找普通 Android 应用。",
-              "按名称搜索、浏览分类，并在安装前查看应用详情。目录包含数千条信息，具体数量和可用内容会随应用来源而变化。"
+              "商店收录数千条 Android 应用信息，涵盖影音、通讯和实用工具等类别。许多兼容应用都能直接在眼镜上下载和安装。",
+              "用遥控器的方向键在应用列表中移动，选择应用即可查看介绍、版本和下载选项。也可以用 RG Board 输入应用名称。"
             ],
             "bullets": [
               "浏览应用、实用工具和媒体软件。",
@@ -396,21 +418,17 @@
             "title": "为 Rokid 开发者留出专门的位置",
             "paragraphs": [
               "精选开发者分类收录为 Rokid 眼镜制作的社区项目。它与更广泛的 Android 目录一起，组成管理器的应用商店。",
-              "被收录不代表这些应用由管理器开发或拥有。每个项目都属于各自的发布者。",
-              "更新应用目录，并改进键盘和鼠标导航。"
+              "被收录不代表这些应用由管理器开发或拥有。每个项目都属于各自的发布者。"
             ]
           },
           {
             "id": "downloads",
-            "title": "下载由你掌控",
-            "paragraphs": [
-              "下载时可以暂停、继续或取消。离开商店后，下载也能在后台继续。受支持的 APK 下载完成后，可以在眼镜上进入安装流程。"
-            ],
-            "bullets": [
-              "暂停下载，稍后继续。",
-              "取消不再需要的下载。",
-              "下载完成后安装受支持的 APK。",
-              "查看受支持的已安装应用是否有更新。"
+            "title": "从下载到安装",
+            "paragraphs": [],
+            "steps": [
+              "打开应用详情，查看可用的安装版本。",
+              "选择“安装”开始下载。浏览其他应用时，也可以暂停或继续下载。",
+              "在眼镜上查看 Android 的确认提示，选择“安装”即可继续。"
             ]
           },
           {
@@ -422,21 +440,47 @@
             ]
           }
         ],
-        "updated": "2026-11-09"
+        "updated": "2026-12-19",
+        "showcase": {
+          "kicker": "Rokid 眼镜实机截图",
+          "heading": "安装或更新应用",
+          "intro": "确认前先核对应用名称和图标。点按截图可查看完整界面。",
+          "notice": "这些英文提示来自 Android，使用管理器的文件工具打开发布方的 APK 后即可看到。商店中的应用和兼容性会有变化，部分功能需要手机或 Google 服务。",
+          "apps": [
+            [
+              "Instagram",
+              "更新已安装的应用",
+              "Android 更新确认界面，应用为 Instagram",
+              "instagram-update.png"
+            ],
+            [
+              "Telegram",
+              "确认安装新应用",
+              "Android 安装确认界面，应用为 Telegram",
+              "telegram-install.png"
+            ],
+            [
+              "WhatsApp",
+              "更新已安装的应用",
+              "Android 更新确认界面，应用为 WhatsApp",
+              "whatsapp-update.png"
+            ]
+          ]
+        }
       },
       "ja": {
         "title": "Rokid Glasses で Android アプリを探す | AI Glasses Manager のアプリストア",
         "description": "数千件の Android アプリと Rokid 向け開発者アプリを眼鏡で検索。ダウンロード管理、対応 APK のインストール、アプリの更新確認ができます。",
         "eyebrow": "内蔵アプリストア",
-        "h1": "眼鏡で使えるアプリを、もっと探そう。",
-        "lede": "普段使いの Android アプリから、Rokid 向けの個性的なプロジェクトまで。",
+        "h1": "Rokid Glasses でアプリをダウンロード",
+        "lede": "アプリの詳細を開いて「インストール」を選ぶと、ダウンロードが始まります。完了後、眼鏡に Android の確認画面が表示されます。",
         "sections": [
           {
             "id": "catalogue",
-            "title": "幅広い Android アプリをひとつのストアで",
+            "title": "数千件のアプリを検索",
             "paragraphs": [
-              "Manager のストアには、厳選アプリや開発者アプリに加え、グローバル向け、中国で利用しやすいアプリなどのコレクションがあります。一般的な Android アプリも、眼鏡ならではのツールも探せます。",
-              "名前で検索したり、カテゴリーから探したり、詳細を確認してからインストールできます。掲載数は数千件規模ですが、提供元の状況によって内容は変わります。"
+              "メディアプレーヤーやメッセージアプリ、便利なツールなど、数千件の Android アプリを検索できます。対応する多くのアプリを眼鏡に直接ダウンロードしてインストールできます。",
+              "リモコンの方向キーで一覧を移動し、アプリを選択すると説明やビルド、ダウンロード方法を確認できます。RG Board でアプリ名を入力することもできます。"
             ],
             "bullets": [
               "アプリ、ユーティリティ、メディア関連ツールを探せます。",
@@ -451,21 +495,17 @@
             "title": "Rokid 向け開発者アプリのコレクション",
             "paragraphs": [
               "開発者アプリのコレクションでは、Rokid Glasses 向けに作られたコミュニティのアプリを紹介しています。幅広い Android アプリを扱うストアの、一部を構成するコレクションです。",
-              "ストアに掲載されているアプリを、すべて Manager が開発しているわけではありません。各アプリの権利や開発は、それぞれの提供者に帰属します。",
-              "カタログを更新し、キーボードとマウスでの操作を改善しました。"
+              "ストアに掲載されているアプリを、すべて Manager が開発しているわけではありません。各アプリの権利や開発は、それぞれの提供者に帰属します。"
             ]
           },
           {
             "id": "downloads",
-            "title": "ダウンロードを自分のペースで",
-            "paragraphs": [
-              "ダウンロードは一時停止、再開、キャンセルができます。ストアを閉じてもバックグラウンドで続けられ、対応する APK のダウンロードが終わったら、眼鏡上でインストールに進めます。"
-            ],
-            "bullets": [
-              "いったん止めて、あとで再開できます。",
-              "不要になったダウンロードをキャンセルできます。",
-              "ダウンロード済みの対応 APK をインストールできます。",
-              "対応するインストール済みアプリの更新を確認できます。"
+            "title": "ダウンロードからインストールまで",
+            "paragraphs": [],
+            "steps": [
+              "アプリの詳細を開き、利用できるビルドを確認します。",
+              "「インストール」を選ぶとダウンロードが始まります。一時停止や再開もできます。",
+              "眼鏡に表示される Android の確認画面で「インストール」を選びます。"
             ]
           },
           {
@@ -477,7 +517,33 @@
             ]
           }
         ],
-        "updated": "2026-11-09"
+        "updated": "2026-12-19",
+        "showcase": {
+          "kicker": "Rokid Glasses の実機画面",
+          "heading": "アプリのインストールと更新",
+          "intro": "確定する前にアプリ名とアイコンを確認します。画像を選ぶと全画面で確認できます。",
+          "notice": "提供元の APK を Manager のファイル機能で開いたときに表示される Android の確認画面です。ストアでの配信状況や互換性はアプリによって異なります。一部の機能にはスマートフォンや Google サービスが必要です。",
+          "apps": [
+            [
+              "Instagram",
+              "インストール済みアプリを更新",
+              "Android の更新確認画面（Instagram）",
+              "instagram-update.png"
+            ],
+            [
+              "Telegram",
+              "新しいアプリのインストールを確認",
+              "Android のインストール確認画面（Telegram）",
+              "telegram-install.png"
+            ],
+            [
+              "WhatsApp",
+              "インストール済みアプリを更新",
+              "Android の更新確認画面（WhatsApp）",
+              "whatsapp-update.png"
+            ]
+          ]
+        }
       }
     },
     "camera-filters": {
@@ -967,13 +1033,14 @@
         "description": "The complete feature guide to AI Glasses Manager: App Store, camera filters, Gallery, Wi-Fi Drop, files, volume, device settings, AI controls, IMU and shortcuts.",
         "eyebrow": "The complete feature guide",
         "h1": "What Manager can do.",
-        "lede": "A practical reference for the current public release, 2.6.4. Each section describes a tool you can use on the glasses.",
+        "lede": "Explore the apps and everyday tools available on Rokid Glasses with Manager 2.6.6.",
         "sections": [
           {
             "id": "store",
             "title": "App Store and installed apps",
             "paragraphs": [
-              "Browse thousands of Android app listings across curated, developer, global and China-friendly selections. Search, view app details, manage downloads and install supported APKs."
+              "Search thousands of Android listings, check the available build and install compatible apps without moving APKs from a computer. You can also explore projects built specifically for Rokid Glasses.",
+              "Use the arrow keys on a remote to move through the grid. Select an app to review its description, build and download options. You can also type a name with RG Board."
             ],
             "bullets": [
               "Pause, resume or cancel downloads.",
@@ -1018,8 +1085,11 @@
             "title": "Device settings and input",
             "paragraphs": [
               "Reach Rokid and Android settings through one consistent menu. Open Wi-Fi, Bluetooth, keyboard, installed-app, storage and battery tools.",
+              "Open Rokid Settings, choose Keyboard and enable RG Board. Select it as your keyboard to type in apps. Use the controls on your glasses or the four arrow keys on a remote.",
               "Available system actions depend on the glasses firmware and Android version."
-            ]
+            ],
+            "image": "rg-board.png",
+            "alt": "RG Board settings with Enable RG Board and Choose keyboard"
           },
           {
             "id": "sound",
@@ -1070,20 +1140,21 @@
             "alt": "Manager 2.6.4 language picker on Rokid Glasses, with Korean selected."
           }
         ],
-        "updated": "2026-11-09"
+        "updated": "2026-12-19"
       },
       "zh": {
         "title": "AI Glasses Manager 全部功能 | Rokid 相机、应用、文件与控制",
         "description": "管理器完整功能说明：应用商店、相机滤镜、图库、Wi-Fi Drop、文件管理、音量、设备设置、AI 控制、IMU 与快捷方式。",
         "eyebrow": "完整功能说明",
         "h1": "管理器能做什么。",
-        "lede": "这里介绍当前公开版本 2.6.4 的实际功能，以及可以在眼镜上使用的工具。",
+        "lede": "了解管理器 2.6.6 在 Rokid 眼镜上提供的应用和日常工具。",
         "sections": [
           {
             "id": "store",
             "title": "应用商店与已安装应用",
             "paragraphs": [
-              "浏览精选应用、开发者项目、全球及中国区友好应用等数千条 Android 应用信息。支持搜索、详情查看、下载管理和受支持 APK 的安装。"
+              "浏览数千条 Android 应用信息，查看可用版本，直接安装兼容的应用，无需从电脑传输 APK。你还可以探索专为 Rokid 眼镜开发的社区项目。",
+              "用遥控器的方向键在应用列表中移动，选择应用即可查看介绍、版本和下载选项。也可以用 RG Board 输入应用名称。"
             ],
             "bullets": [
               "暂停、继续或取消下载。",
@@ -1128,8 +1199,11 @@
             "title": "设备设置与输入",
             "paragraphs": [
               "通过统一菜单进入 Rokid 和 Android 设置，包括 Wi-Fi、蓝牙、键盘、已安装应用、存储和电池工具。",
+              "打开 Rokid 设置，进入键盘选项，启用并选择 RG Board，即可在应用中输入文字。支持眼镜操控和遥控器方向键。",
               "具体系统操作会随眼镜固件和 Android 版本而有所不同。"
-            ]
+            ],
+            "image": "rg-board.png",
+            "alt": "RG Board 设置界面，可启用并选择键盘"
           },
           {
             "id": "sound",
@@ -1180,20 +1254,21 @@
             "alt": "Rokid 眼镜上的管理器 2.6.4 语言选择界面，当前显示韩语选项。"
           }
         ],
-        "updated": "2026-11-09"
+        "updated": "2026-12-19"
       },
       "ja": {
         "title": "AI Glasses Manager の全機能 | カメラ・アプリ・ファイル・各種設定",
         "description": "アプリストア、カメラフィルター、アルバム、Wi-Fi Drop、ファイル管理、音量調整、端末設定、AI 操作、IMU、ショートカットなどの機能をご紹介します。",
         "eyebrow": "機能ガイド",
         "h1": "Manager でできること。",
-        "lede": "現在公開中の 2.6.4 をもとに、眼鏡で使える機能をまとめました。",
+        "lede": "Manager 2.6.6 で使える Rokid Glasses 向けのアプリや日常のツールを紹介します。",
         "sections": [
           {
             "id": "store",
             "title": "アプリストアとアプリの管理",
             "paragraphs": [
-              "厳選アプリ、開発者アプリ、グローバル向け、中国で利用しやすいアプリなど、数千件の Android アプリを閲覧できます。検索や詳細の確認、ダウンロード管理、対応 APK のインストールができます。"
+              "数千件の Android アプリから目的のものを探し、対応するビルドを選んでインストールできます。パソコンから APK を転送する必要はありません。Rokid Glasses 向けのコミュニティ作品も探せます。",
+              "リモコンの方向キーで一覧を移動し、アプリを選択すると説明やビルド、ダウンロード方法を確認できます。RG Board でアプリ名を入力することもできます。"
             ],
             "bullets": [
               "ダウンロードの一時停止、再開、キャンセル。",
@@ -1238,8 +1313,11 @@
             "title": "端末と入力の設定",
             "paragraphs": [
               "統一されたメニューから、Rokid や Android の設定にアクセスできます。Wi-Fi、Bluetooth、キーボード、インストール済みアプリ、ストレージ、バッテリー関連の機能を開けます。",
+              "Rokid 設定からキーボードを開き、RG Board を有効にして入力方法に選択します。眼鏡の操作部やリモコンの方向キーで入力できます。",
               "利用できるシステム操作は、眼鏡のファームウェアや Android のバージョンによって異なります。"
-            ]
+            ],
+            "image": "rg-board.png",
+            "alt": "RG Board を有効にしてキーボードを選ぶ設定画面"
           },
           {
             "id": "sound",
@@ -1290,7 +1368,7 @@
             "alt": "Rokid Glasses 上の Manager 2.6.4 の言語選択画面。韓国語が選択されています。"
           }
         ],
-        "updated": "2026-11-09"
+        "updated": "2026-12-19"
       }
     },
     "help": {
@@ -1379,7 +1457,7 @@
             ]
           }
         ],
-        "updated": "2026-11-09"
+        "updated": "2026-12-19"
       },
       "zh": {
         "title": "在 Rokid 眼镜上安装和激活 AI Glasses Manager | 帮助与常见问题",
@@ -1466,7 +1544,7 @@
             ]
           }
         ],
-        "updated": "2026-11-09"
+        "updated": "2026-12-19"
       },
       "ja": {
         "title": "AI Glasses Manager のインストールと有効化 | Rokid Glasses 向けガイド",
@@ -1553,37 +1631,125 @@
             ]
           }
         ],
-        "updated": "2026-11-09"
+        "updated": "2026-12-19"
       }
     },
     "updates": {
       "en": {
         "title": "AI Glasses Manager updates & release notes | What changed in each version",
-        "description": "AI Glasses Manager release notes and version history, including version 2.6.5.",
+        "description": "AI Glasses Manager release notes and version history, including version 2.6.6.",
         "eyebrow": "Updates from Bruce",
         "h1": "What’s new, version by version.",
         "lede": "Features, everyday improvements and fixes from 2.5.9 onward, with the original GitHub release notes linked alongside each entry.",
-        "updated": "2026-11-23"
+        "updated": "2026-12-19"
       },
       "zh": {
         "title": "AI Glasses Manager 版本更新 | 每个版本的新功能与修复",
-        "description": "AI Glasses Manager 的更新记录与版本历史，包含 2.6.5 版本。",
+        "description": "AI Glasses Manager 的更新记录与版本历史，包含 2.6.6 版本。",
         "eyebrow": "Bruce 的更新记录",
         "h1": "每个版本，都说清楚。",
         "lede": "这里整理 2.5.9 起各版本的新功能、日常改进和修复内容，并附上对应的原始 GitHub 更新说明。",
-        "updated": "2026-11-23"
+        "updated": "2026-12-19"
       },
       "ja": {
         "title": "AI Glasses Manager 更新情報 | バージョンごとの新機能と修正",
-        "description": "AI Glasses Manager の更新履歴とリリースノート。バージョン 2.6.5 を掲載しています。",
+        "description": "AI Glasses Manager の更新履歴とリリースノート。バージョン 2.6.6 を掲載しています。",
         "eyebrow": "Bruce からの更新情報",
         "h1": "アップデートの内容を、ひとつずつ。",
         "lede": "2.5.9 以降の新機能、使い勝手の改善、不具合修正をまとめています。それぞれのページから、GitHub の元のリリースノートも確認できます。",
-        "updated": "2026-11-23"
+        "updated": "2026-12-19"
       }
     }
   },
   "releases": [
+    {
+      "version": "2.6.6",
+      "published": "2026-12-19T13:54:46Z",
+      "en": {
+        "title": "RG Board and remote navigation",
+        "summary": "Type on your glasses with RG Board and use all four directions on your remote in Home, the App Store and the keyboard.",
+        "items": [
+          [
+            "Type directly on your glasses",
+            [
+              "Introducing RG Board, a built-in keyboard with offline voice typing in English and Chinese, plus Chinese Pinyin support.",
+              "Open Rokid Settings, choose Keyboard and enable RG Board. Select it as your keyboard to type in apps. Use the controls on your glasses or the four arrow keys on a remote."
+            ],
+            {
+              "image": "rg-board.png",
+              "alt": "RG Board settings with Enable RG Board and Choose keyboard"
+            }
+          ],
+          [
+            "Four-way remote navigation",
+            [
+              "Added four-way remote control navigation for the Home screen, App Store and RG Board.",
+              "Bug fixes and quality-of-life improvements."
+            ],
+            {
+              "image": "home.png",
+              "alt": "AI Glasses Manager Home on Rokid Glasses"
+            }
+          ]
+        ]
+      },
+      "zh": {
+        "title": "RG Board 键盘与遥控器导航",
+        "summary": "使用 RG Board 在眼镜上输入文字。主界面、应用商店和键盘均支持遥控器四向导航。",
+        "items": [
+          [
+            "直接在眼镜上输入文字",
+            [
+              "新增内置键盘 RG Board，支持中英文离线语音输入和中文拼音输入。",
+              "打开 Rokid 设置，进入键盘选项，启用并选择 RG Board，即可在应用中输入文字。支持眼镜操控和遥控器方向键。"
+            ],
+            {
+              "image": "rg-board.png",
+              "alt": "RG Board 设置界面，可启用并选择键盘"
+            }
+          ],
+          [
+            "遥控器四向导航",
+            [
+              "主界面、应用商店和 RG Board 键盘现已支持使用遥控器上下左右导航。",
+              "修复问题，优化日常使用体验。"
+            ],
+            {
+              "image": "home.png",
+              "alt": "Rokid 眼镜上的管理器主页"
+            }
+          ]
+        ]
+      },
+      "ja": {
+        "title": "RG Board とリモコン操作",
+        "summary": "RG Board で眼鏡に直接文字を入力できます。ホーム画面、アプリストア、キーボードでリモコンの上下左右キーに対応しました。",
+        "items": [
+          [
+            "眼鏡で直接文字を入力",
+            [
+              "内蔵キーボード「RG Board」を追加しました。英語と中国語のオフライン音声入力に加え、中国語のピンイン入力にも対応しています。",
+              "Rokid 設定からキーボードを開き、RG Board を有効にして入力方法に選択します。眼鏡の操作部やリモコンの方向キーで入力できます。"
+            ],
+            {
+              "image": "rg-board.png",
+              "alt": "RG Board を有効にしてキーボードを選ぶ設定画面"
+            }
+          ],
+          [
+            "リモコンの上下左右キーに対応",
+            [
+              "ホーム画面、アプリストア、RG Board でリモコンの上下左右キーを使って移動できるようになりました。",
+              "不具合を修正し、使い勝手を改善しました。"
+            ],
+            {
+              "image": "home.png",
+              "alt": "Rokid Glasses に表示された AI Glasses Manager のホーム画面"
+            }
+          ]
+        ]
+      }
+    },
     {
       "version": "2.6.5",
       "published": "2026-11-23T02:14:25Z",
