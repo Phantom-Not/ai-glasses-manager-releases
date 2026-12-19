@@ -108,8 +108,10 @@ def check():
             if fragment:assert target in pages and fragment in pages[target].ids,('Broken fragment',file,link)
         if page.canonical[0] in (BASE+'/'+locale, BASE+'/'+locale+'app-store/'):
             assert 'install-examples' in page.ids, ('Missing installation examples',file)
-            for name in ('instagram-update.png','telegram-install.png','whatsapp-update.png'):
-                assert PREFIX+'/images/'+name in page.links, ('Missing installation screenshot',file,name)
+            assert text.count('aria-haspopup="dialog" data-caption=')==3, ('Missing app preview controls',file)
+            assert text.count('class="app-screens"')==1 and text.count('<dialog ')==1, ('Missing or duplicate viewer',file)
+            for name in ('instagram-store.png','telegram-install.png','whatsapp-store.png'):
+                assert PREFIX+'/images/'+name in page.links, ('Missing app screenshot',file,name)
         for img in page.images:
             assert 'alt' in img and 'width' in img and 'height' in img,('Image dimensions/alt',file,img)
             target,_=local_target(img.get('src',''),file);assert target and target.is_file(),('Missing image',file,img)
@@ -119,7 +121,8 @@ def check():
                 assert re.fullmatch(r'[1-9][0-9]*w',descriptor),('Invalid responsive image width',file,candidate)
                 target,_=local_target(source,file);assert target and target.is_file(),('Missing responsive image',file,source)
         viewer_pages={('' if key=='en' else key+'/')+suffix for key in DATA['locales'] for suffix in ['index.html','camera-filters/index.html']}
-        expects_viewer=file.relative_to(DOCS.resolve()).as_posix() in viewer_pages
+        has_filters=file.relative_to(DOCS.resolve()).as_posix() in viewer_pages
+        expects_viewer=has_filters or page.canonical[0]==BASE+'/'+locale+'app-store/'
         assert page.executable_scripts==[PREFIX+'/assets/theme.js']+([PREFIX+'/assets/photo-viewer.js'] if expects_viewer else []),('Photo viewer script missing or unexpected',file)
         if expects_viewer:assert {'photo-viewer-title','photo-viewer-caption','photo-viewer-image'}.issubset(page.ids),('Photo viewer markup missing',file)
         else:assert 'photo-viewer-title' not in page.ids,('Photo viewer on an unexpected page',file)
@@ -135,7 +138,7 @@ def check():
             if item.get('@type')=='MobileApplication':
                 assert item['softwareVersion']==DATA['current_version']
                 assert any(price in text for price in ['$1.99','1.99 美元','1.99 米ドル']),'Offer must match visible pricing'
-        if expects_viewer:
+        if has_filters:
             filters=DATA['pages']['camera-filters'][key]['filters']
             assert text.count('class="filter-card filter-')==len(filters),('Incomplete filter gallery',file)
             assert all(PREFIX+'/images/'+row['image'] in page.links for row in filters),('Missing gallery photo link',file)

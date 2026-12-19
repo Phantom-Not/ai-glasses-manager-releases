@@ -209,7 +209,7 @@
         "intro": "Hi, I’m Bruce. I built Manager so I could do more on my glasses without reaching for my phone each time. This is the official guide to what the app can do and what changes with each release.",
         "secondary": "See all features",
         "store_head": "Apps you know, right on your glasses.",
-        "store_body": "Search thousands of Android listings, check the available build and install compatible apps without moving APKs from a computer. You can also explore projects built specifically for Rokid Glasses.",
+        "store_body": "Browse thousands of Android apps, including ones made just for Rokid Glasses. Install compatible apps straight from the store, no computer needed.",
         "camera_head": "See the everyday differently.",
         "camera_body": "See how the six filters change the look of a familiar scene, from Matrix code and Cyber Glitch to VHS tape and glowing light trails.",
         "daily_head": "The everyday things matter, too.",
@@ -246,7 +246,7 @@
         "intro": "我是 Bruce。我开发管理器，是因为希望在眼镜上直接完成更多操作，不必总是拿出手机。这里介绍应用的实际功能，也会说明每个版本带来了什么变化。",
         "secondary": "查看全部功能",
         "store_head": "熟悉的应用，直接装到眼镜上",
-        "store_body": "浏览数千条 Android 应用信息，查看可用版本，直接安装兼容的应用，无需从电脑传输 APK。你还可以探索专为 Rokid 眼镜开发的社区项目。",
+        "store_body": "从数千款 Android 应用中找到喜欢的，兼容的应用可以直接装到眼镜上，不用电脑。还有专为 Rokid 眼镜开发的应用等你探索。",
         "camera_head": "熟悉的风景，也能拍出新感觉。",
         "camera_body": "看看六款滤镜如何改变熟悉的场景，从矩阵的绿色代码、赛博故障，到 VHS 的复古质感和发光轨迹。",
         "daily_head": "日常操作，也值得更顺手。",
@@ -283,7 +283,7 @@
         "intro": "開発者の Bruce です。スマートフォンを取り出さなくても、眼鏡でもっといろいろなことができたら。そんな思いで Manager を作りました。このサイトでは、アプリの機能や各バージョンの更新内容をご紹介します。",
         "secondary": "すべての機能を見る",
         "store_head": "いつものアプリを、眼鏡にも。",
-        "store_body": "数千件の Android アプリから目的のものを探し、対応するビルドを選んでインストールできます。パソコンから APK を転送する必要はありません。Rokid Glasses 向けのコミュニティ作品も探せます。",
+        "store_body": "数千の Android アプリからお目当てのものを探して、対応アプリを眼鏡に直接インストール。パソコンは不要です。Rokid Glasses 専用のアプリも見つかります。",
         "camera_head": "いつもの景色を、少し違う一枚に。",
         "camera_body": "マトリックス のコードや サイバー・グリッチ から、VHS の質感や光の軌跡まで、6種類のフィルターの作例をご覧ください。",
         "camera_link": "フィルターと使い方を見る",
@@ -319,19 +319,14 @@
         "description": "Browse thousands of Android apps and curated Rokid developer projects on your glasses. Search, manage downloads, install supported APKs and check app updates.",
         "eyebrow": "The built-in App Store",
         "h1": "Download apps on Rokid Glasses",
-        "lede": "Find an app, check its details and choose Install. Manager handles the download, then Android asks you to confirm on the glasses.",
+        "lede": "Looking for a music player, a messaging app or something built just for your glasses? Start in Manager’s App Store.",
         "sections": [
           {
             "id": "catalogue",
-            "title": "Search thousands of listings",
+            "title": "Find your favorites",
             "paragraphs": [
-              "Browse thousands of Android listings, including media players, messaging apps and utilities. Many compatible apps can be downloaded and installed directly on the glasses.",
-              "Use the arrow keys on a remote to move through the grid. Select an app to review its description, build and download options. You can also type a name with RG Board."
-            ],
-            "bullets": [
-              "Browse apps, utilities and media tools.",
-              "Explore global and China-friendly selections.",
-              "See app details and available download options."
+              "Type a name with RG Board or browse with the arrow keys on your remote. There are thousands of Android apps to explore.",
+              "Switch between global and China-friendly selections, then open a listing to see which versions are available."
             ],
             "image": "app-store.png",
             "alt": "AI Glasses Manager App Store on Rokid Glasses"
@@ -356,37 +351,42 @@
           },
           {
             "id": "offline",
-            "title": "Keep browsing what is already loaded",
+            "title": "When Wi-Fi drops out",
             "paragraphs": [
-              "Previously loaded app information remains available when the connection drops. Manager also provides offline and network guidance so a missing connection is easier to understand.",
-              "Sources and download options can change. Some listings use an external store, and Android app features may depend on hardware or input methods the glasses do not have."
+              "You can still browse listings you’ve already opened. Reconnect when you’re ready to download.",
+              "Some listings open another store. Apps that rely on a touchscreen or other hardware may have limited features on the glasses."
             ]
           }
         ],
         "updated": "2026-12-19",
         "showcase": {
           "kicker": "On Rokid Glasses",
-          "heading": "Install or update an app",
-          "intro": "Check the app name and icon before you confirm. Select a screenshot to see the full display.",
-          "notice": "These are Android prompts for publisher APKs opened in Manager’s Files tool. Store availability and app compatibility vary. Some features require a phone or Google services.",
+          "heading": "A closer look",
+          "intro": "Look up Instagram or WhatsApp right on your glasses. Already have an APK? You can open it in Files, like we did here with Telegram.",
+          "notice": "Some apps need a phone or Google services. Availability varies by region.",
+          "link": "Explore the App Store",
+          "viewer_label": "App Store",
+          "viewer_close": "Close image",
+          "viewer_loading": "Loading image…",
+          "viewer_error": "Couldn’t load this image. Please try again.",
           "apps": [
             [
               "Instagram",
-              "Update an existing app",
-              "Android update confirmation for Instagram on Rokid Glasses",
-              "instagram-update.png"
-            ],
-            [
-              "Telegram",
-              "Confirm a new installation",
-              "Android installation confirmation for Telegram on Rokid Glasses",
-              "telegram-install.png"
+              "Instagram in Manager’s App Store",
+              "Instagram search result with the app icon and description on Rokid Glasses",
+              "instagram-store.png"
             ],
             [
               "WhatsApp",
-              "Update an existing app",
-              "Android update confirmation for WhatsApp on Rokid Glasses",
-              "whatsapp-update.png"
+              "WhatsApp in Manager’s App Store",
+              "WhatsApp listing with the app icon and description on Rokid Glasses",
+              "whatsapp-store.png"
+            ],
+            [
+              "Telegram",
+              "Installing Telegram from Files",
+              "Android installation confirmation for Telegram on Rokid Glasses",
+              "telegram-install.png"
             ]
           ]
         }
@@ -442,28 +442,33 @@
         ],
         "updated": "2026-12-19",
         "showcase": {
-          "kicker": "Rokid 眼镜实机截图",
-          "heading": "安装或更新应用",
-          "intro": "确认前先核对应用名称和图标。点按截图可查看完整界面。",
-          "notice": "这些英文提示来自 Android，使用管理器的文件工具打开发布方的 APK 后即可看到。商店中的应用和兼容性会有变化，部分功能需要手机或 Google 服务。",
+          "kicker": "Rokid 眼镜上的画面",
+          "heading": "在眼镜上是什么样？",
+          "intro": "看看应用商店里的 Instagram 和 WhatsApp，以及在文件管理器中打开 Telegram 安装包时的提示。",
+          "notice": "部分应用需要手机或 Google 服务。不同地区可用的应用有所不同。",
+          "link": "逛逛应用商店",
+          "viewer_label": "应用商店",
+          "viewer_close": "关闭图片",
+          "viewer_loading": "正在加载图片…",
+          "viewer_error": "图片加载失败，请重试。",
           "apps": [
             [
               "Instagram",
-              "更新已安装的应用",
-              "Android 更新确认界面，应用为 Instagram",
-              "instagram-update.png"
-            ],
-            [
-              "Telegram",
-              "确认安装新应用",
-              "Android 安装确认界面，应用为 Telegram",
-              "telegram-install.png"
+              "应用商店中的 Instagram",
+              "Rokid 眼镜上的 Instagram 搜索结果、应用图标和简介",
+              "instagram-store.png"
             ],
             [
               "WhatsApp",
-              "更新已安装的应用",
-              "Android 更新确认界面，应用为 WhatsApp",
-              "whatsapp-update.png"
+              "应用商店中的 WhatsApp",
+              "Rokid 眼镜上的 WhatsApp 应用图标和简介",
+              "whatsapp-store.png"
+            ],
+            [
+              "Telegram",
+              "从文件管理器安装 Telegram",
+              "Android 安装确认界面，应用为 Telegram",
+              "telegram-install.png"
             ]
           ]
         }
@@ -519,28 +524,33 @@
         ],
         "updated": "2026-12-19",
         "showcase": {
-          "kicker": "Rokid Glasses の実機画面",
-          "heading": "アプリのインストールと更新",
-          "intro": "確定する前にアプリ名とアイコンを確認します。画像を選ぶと全画面で確認できます。",
-          "notice": "提供元の APK を Manager のファイル機能で開いたときに表示される Android の確認画面です。ストアでの配信状況や互換性はアプリによって異なります。一部の機能にはスマートフォンや Google サービスが必要です。",
+          "kicker": "Rokid Glasses の画面",
+          "heading": "眼鏡ではどう見える？",
+          "intro": "アプリストアで Instagram や WhatsApp を探したときの画面と、ファイルから Telegram の APK を開いたときの確認画面です。",
+          "notice": "一部のアプリにはスマートフォンや Google サービスが必要です。利用できるアプリは地域によって異なります。",
+          "link": "アプリストアをもっと見る",
+          "viewer_label": "アプリストア",
+          "viewer_close": "画像を閉じる",
+          "viewer_loading": "画像を読み込み中…",
+          "viewer_error": "画像を読み込めませんでした。もう一度お試しください。",
           "apps": [
             [
               "Instagram",
-              "インストール済みアプリを更新",
-              "Android の更新確認画面（Instagram）",
-              "instagram-update.png"
-            ],
-            [
-              "Telegram",
-              "新しいアプリのインストールを確認",
-              "Android のインストール確認画面（Telegram）",
-              "telegram-install.png"
+              "アプリストアの Instagram",
+              "Rokid Glasses に表示された Instagram の検索結果とアイコン、アプリの説明",
+              "instagram-store.png"
             ],
             [
               "WhatsApp",
-              "インストール済みアプリを更新",
-              "Android の更新確認画面（WhatsApp）",
-              "whatsapp-update.png"
+              "アプリストアの WhatsApp",
+              "Rokid Glasses に表示された WhatsApp のアイコンとアプリの説明",
+              "whatsapp-store.png"
+            ],
+            [
+              "Telegram",
+              "ファイルから Telegram をインストール",
+              "Android のインストール確認画面（Telegram）",
+              "telegram-install.png"
             ]
           ]
         }
